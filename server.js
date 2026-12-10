@@ -9,6 +9,7 @@ const crypto = require("crypto");
 const path = require("path");
 
 const app = express();
+app.set("trust proxy", 1);
 const PORT = Number(process.env.PORT || 3000);
 const db = new Database(process.env.DB_PATH || "./data/dojrp.sqlite");
 db.pragma("journal_mode = WAL");
