@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07162b">
+<title>DOJ:RP Florida State Roleplay</title>
+<style>
+:root{--navy:#07162b;--navy2:#102b4c;--gold:#d8b66d;--cream:#f5f1e8;--paper:#f4f6f8;--ink:#172235;--muted:#68778b;--line:#dfe5ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,Segoe UI,Arial,sans-serif}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}
+header{height:76px;position:fixed;z-index:20;top:0;left:0;right:0;background:#061326eF;border-bottom:1px solid #ffffff20;backdrop-filter:blur(14px);color:#fff}.nav{height:100%;max-width:1240px;margin:auto;padding:0 25px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;gap:12px;align-items:center;min-width:225px}.seal{width:43px;height:43px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:700 12px Georgia;box-shadow:inset 0 0 0 3px #07162b,inset 0 0 0 4px #d8b66d77}.brand b{display:block;font-size:13px;letter-spacing:.13em}.brand small{display:block;color:#c5cfdd;font-size:9px;letter-spacing:.16em;text-transform:uppercase}nav{display:flex;align-items:center;gap:22px}nav a{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#e1e7ef}nav a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 17px;background:var(--gold);color:#111d2d;border:0;border-radius:3px;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.menu{display:none;background:none;border:1px solid #ffffff55;color:#fff;padding:8px 11px;border-radius:3px}
+.hero{min-height:730px;padding:145px 25px 90px;color:white;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#061326f2 0%,#07182edb 48%,#07182e70 100%),radial-gradient(ellipse at 78% 35%,#486987 0,#183957 25%,#07162b 68%)}.hero:before{content:"";position:absolute;right:-8%;top:12%;width:58vw;height:58vw;max-width:760px;max-height:760px;border:1px solid #d8b66d55;border-radius:50%;box-shadow:0 0 0 30px #d8b66d0b,0 0 0 90px #d8b66d09,0 0 0 160px #d8b66d07}.hero:after{content:"FLORIDA • JUSTICE • SERVICE";position:absolute;right:5%;bottom:12%;font:italic 13px Georgia;letter-spacing:.35em;color:#d8b66d99;transform:rotate(-90deg);transform-origin:right}.hero-inner{position:relative;z-index:1;max-width:1190px;width:100%;margin:auto}.eyebrow,.kicker{font-size:10px;font-weight:900;letter-spacing:.23em;text-transform:uppercase;color:var(--gold)}h1{font:500 clamp(49px,7vw,88px)/.99 Georgia,serif;max-width:760px;margin:19px 0 22px;letter-spacing:-.035em}h1 span{color:var(--gold)}.hero p{max-width:610px;color:#d4dce7;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn.secondary{background:transparent;border:1px solid #d4dce788;color:#fff}.hero-meta{display:flex;gap:32px;margin-top:65px;flex-wrap:wrap}.hero-meta div{border-left:2px solid var(--gold);padding-left:12px}.hero-meta b{display:block;font:24px Georgia;color:#fff}.hero-meta small{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#c3cddd}
+.notice{background:var(--cream);border-bottom:1px solid #e5dcc9;color:#4c422e;padding:12px 25px;text-align:center;font-size:11px;letter-spacing:.04em}.notice strong{color:#8a6b35}
+section{scroll-margin-top:75px}.wrap{max-width:1190px;margin:auto;padding:90px 25px}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:36px}.section-top h2{font:500 clamp(32px,4vw,48px)/1.08 Georgia,serif;color:var(--navy);margin:8px 0}.section-top p{max-width:510px;color:var(--muted);font-size:13px;margin:0}.about-grid{display:grid;grid-template-columns:1fr .9fr;gap:60px;align-items:center}.about-copy h2{font:500 43px/1.1 Georgia;color:var(--navy);margin:10px 0 18px}.about-copy p{color:var(--muted);font-size:14px}.about-art{min-height:360px;border-radius:5px;position:relative;overflow:hidden;background:radial-gradient(circle at 70% 30%,#416485,#183a5b 35%,#07162b 78%);display:grid;place-items:center}.about-art:before,.about-art:after{content:"";position:absolute;border:1px solid #d8b66d55;border-radius:50%;width:260px;height:260px}.about-art:after{width:320px;height:320px}.big-seal{position:relative;z-index:1;width:170px;height:170px;border:3px double var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:28px Georgia;box-shadow:0 0 0 10px #d8b66d10}.big-seal small{display:block;font:8px Arial;letter-spacing:.2em;text-align:center;margin-top:-42px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}.stat{border-top:1px solid #c9b27e;padding-top:12px}.stat b{display:block;font:29px Georgia;color:#8d703c}.stat small{font-size:9px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.departments{background:#e9edf2}.dept-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.dept{background:white;border:1px solid var(--line);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:40% 60%;min-height:225px;transition:.2s}.dept:hover{transform:translateY(-3px);box-shadow:0 15px 35px #0c1c3216}.dept-visual{background:linear-gradient(145deg,#173b60,#07162b);position:relative;display:grid;place-items:center;overflow:hidden;color:var(--gold)}.dept-visual:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #d8b66d66;border-radius:50%;box-shadow:0 0 0 15px #d8b66d0b,0 0 0 40px #d8b66d0b}.dept-visual span{position:relative;font:500 25px Georgia;letter-spacing:.08em}.dept-copy{padding:23px}.dept-copy h3{font:500 22px Georgia;color:var(--navy);margin:0 0 8px}.dept-copy p{font-size:12px;color:var(--muted);margin:0 0 16px}.textlink{color:#92713a;font-size:10px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;border:0;background:none;padding:0}
+.leadership{background:var(--navy);color:white}.leadership .section-top h2{color:white}.leadership .section-top p{color:#c2ccda}.leaders{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.leader{border:1px solid #ffffff27;background:#ffffff09;padding:23px;border-radius:4px}.leader .initial{width:50px;height:50px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:18px Georgia;margin-bottom:17px}.leader h3{font:500 21px Georgia;margin:0}.leader p{font-size:11px;color:#bac7d8;margin:4px 0 0}.leader small{display:block;color:var(--gold);font-size:9px;letter-spacing:.13em;text-transform:uppercase;margin-top:12px}
+.announcements{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.announcement{background:#fff;border:1px solid var(--line);padding:22px;border-radius:4px}.announcement time{color:#94733c;font-size:9px;font-weight:900;letter-spacing:.15em}.announcement h3{font:500 20px Georgia;color:var(--navy);margin:10px 0}.announcement p{font-size:12px;color:var(--muted);margin:0}
+.staff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.staff-group{background:white;border:1px solid var(--line);border-radius:4px;padding:18px}.staff-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.staff-head b{font:500 19px Georgia;color:var(--navy)}.staff-head button{background:#f2eee4;border:0;color:#806333;border-radius:3px;padding:7px 10px;font-size:10px;font-weight:800}.staff-list{display:none;padding:13px 0 0;margin-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.staff-list.open{display:block}.staff-list p{margin:5px 0}
+.join{background:linear-gradient(115deg,#08172d,#153657);color:white}.join .wrap{display:flex;align-items:center;justify-content:space-between;gap:35px}.join h2{font:500 42px Georgia;margin:7px 0}.join p{font-size:13px;color:#c7d2e0;max-width:600px}
+.apply-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}.apply-info h2{font:500 40px Georgia;color:var(--navy);margin:8px 0 15px}.apply-info p{font-size:13px;color:var(--muted)}.form{background:white;border:1px solid var(--line);padding:25px;border-radius:5px}.form h3{font:500 23px Georgia;color:var(--navy);margin:0 0 12px}label{display:block;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#586579;margin:12px 0 6px}input,select,textarea{width:100%;padding:11px;border:1px solid #d8dfe7;border-radius:3px;background:#fff;font-size:12px;color:var(--ink)}textarea{min-height:90px;resize:vertical}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.submit{margin-top:17px;width:100%;border:0;background:var(--navy);color:white;padding:13px;font-size:10px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;border-radius:3px}.form-note{font-size:10px;color:#8a96a6;margin-top:10px}
+footer{background:#040e1d;color:#c1ccda;padding:35px 25px}.foot{max-width:1190px;margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center}.foot b{font-size:12px;letter-spacing:.13em;color:white}.foot small{display:block;color:#8796aa;font-size:10px;margin-top:5px}.foot .disclaimer{max-width:440px;text-align:right}
+.modal{position:fixed;inset:0;background:#020916c9;z-index:40;display:none;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modal-card{max-width:520px;width:100%;background:white;padding:30px;border-radius:5px;position:relative}.modal-card h2{font:500 29px Georgia;color:var(--navy);margin:8px 0}.modal-card p{font-size:13px;color:var(--muted)}.x{position:absolute;right:15px;top:12px;border:0;background:none;font-size:24px;color:#607085}
+.toast{position:fixed;bottom:20px;right:20px;z-index:50;background:#102b4c;color:white;border-left:3px solid var(--gold);padding:13px 17px;border-radius:3px;display:none;font-size:12px;box-shadow:0 10px 30px #0003}
+@media(max-width:900px){nav{display:none;position:absolute;top:76px;left:0;right:0;padding:22px;background:#07162b;flex-direction:column;align-items:flex-start;border-top:1px solid #ffffff20}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid,.apply-layout{grid-template-columns:1fr}.dept-grid{grid-template-columns:1fr}.hero{min-height:680px}.hero:after{display:none}}
+@media(max-width:600px){.wrap{padding:65px 18px}.nav{padding:0 17px}.brand{min-width:0}.brand b{font-size:11px}.hero{padding:130px 19px 60px;min-height:680px}.hero-meta{gap:17px;margin-top:45px}.hero-meta b{font-size:20px}.dept{grid-template-columns:1fr}.dept-visual{min-height:115px}.leaders,.announcements,.staff-grid{grid-template-columns:1fr}.section-top{display:block}.section-top p{margin-top:8px}.join .wrap{display:block}.join h2{font-size:34px}.fields{grid-template-columns:1fr}.foot{display:block}.foot .disclaimer{text-align:left;margin-top:18px}.about-copy h2{font-size:35px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="brand" href="#home"><div class="seal">DOJ</div><div><b>DOJ:RP FLORIDA</b><small>Department of Justice · Roleplay</small></div></a><button class="menu" id="menu">☰</button><nav id="nav"><a href="#about">About</a><a href="#departments">Departments</a><a href="#leadership">Leadership</a><a href="#announcements">News</a><a href="#staff">Staff</a><a href="#applications">Join Discord</a></nav><a class="nav-cta" href="https://discord.gg/ugkSSc6EP3" target="_blank" rel="noopener">Main Community Discord</a><a class="nav-cta" id="loginLink" href="/auth/discord">Discord Login</a></div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">Florida State Roleplay · Emergency Response: Liberty County</div><h1>Protecting Florida.<br><span>Serving the community.</span></h1><p>Welcome to DOJ:RP Florida State Roleplay — a structured roleplay community bringing federal and state agencies together through immersive scenarios, teamwork, and professional standards.</p><div class="hero-actions"><a class="btn" href="https://discord.gg/ugkSSc6EP3" target="_blank" rel="noopener">Join Main Community Discord</a><a class="btn secondary" href="#departments">Explore departments</a></div><div class="hero-meta"><div><b>01</b><small>One community</small></div><div><b>05</b><small>Agency areas</small></div><div><b>100%</b><small>Roleplay focused</small></div></div></div></section>
+<div class="notice"><strong>Community notice</strong> &nbsp; DOJ:RP Florida State Roleplay is a fictional gaming community and is not affiliated with any real government agency.</div>
+<section id="about"><div class="wrap"><div class="about-grid"><div class="about-copy"><div class="kicker">About our community</div><h2>One community.<br>Many ways to serve.</h2><p>DOJ:RP Florida State Roleplay is built for players who enjoy organized, immersive law-enforcement and justice roleplay. Our agencies work together to create memorable scenarios, develop skills, and keep the experience fair and welcoming.</p><p>Whether your interests are investigations, state patrol, corrections, or courtroom roleplay, there is a place to contribute. Our community values respect, communication, teamwork, and consistent roleplay standards.</p><div class="stats"><div class="stat"><b>5</b><small>Agency areas</small></div><div class="stat"><b>RP</b><small>Community first</small></div><div class="stat"><b>24/7</b><small>Community hub</small></div></div></div><div class="about-art"><div class="big-seal">DOJ<small>FLORIDA ROLEPLAY</small></div></div></div></div></section>
+<section class="departments" id="departments"><div class="wrap"><div class="section-top"><div><div class="kicker">Find your place</div><h2>Our departments</h2></div><p>Each department has its own mission, leadership structure, training path, and roleplay opportunities. Select a department to learn more.</p></div><div class="dept-grid" id="deptGrid"></div></div></section>
+<section class="leadership" id="leadership"><div class="wrap"><div class="section-top"><div><div class="kicker">Command & administration</div><h2>Leadership team</h2></div><p>Our leadership team supports department operations, community standards, and the member experience.</p></div><div class="leaders" id="leaders"></div><p style="font-size:10px;color:#91a1b6;margin-top:18px">Leadership positions are editable placeholders. Add your actual Roblox/Discord usernames before launch.</p></div></section>
+<section id="announcements"><div class="wrap"><div class="section-top"><div><div class="kicker">What's happening</div><h2>Latest announcements</h2></div><p>Stay up to date with department recruitment, community events, and important notices.</p></div><div class="announcements" id="news"></div></div></section>
+<section id="staff" style="background:#e9edf2"><div class="wrap"><div class="section-top"><div><div class="kicker">The people behind DOJ</div><h2>Staff directory</h2></div><p>Browse the staff structure. Expand a team to see its current members and assigned roles.</p></div><div class="staff-grid" id="staffGrid"></div></div></section>
+<section class="join"><div class="wrap"><div><div class="kicker">Your next chapter starts here</div><h2>Ready to join DOJ:RP?</h2><p>Become part of Florida State Roleplay. Explore departments, meet the community, and find the role that fits your interests.</p></div><a class="btn" href="https://discord.gg/ugkSSc6EP3" target="_blank" rel="noopener">Main Community Discord →</a></div></section>
+<section id="applications"><div class="wrap"><div class="apply-layout"><div class="apply-info"><div class="kicker">Recruitment</div><h2>Apply through Discord.</h2><p>DOJ:RP Florida State Roleplay accepts all department applications through our Discord server. Join the main community Discord, then follow the instructions to enter the DOJ or department server.</p><p><b>Application process</b><br>1. Join the main community Discord.<br>2. Choose DOJ or a department server below.<br>3. Follow that server’s recruitment instructions.</p></div><div class="form"><h3>Applications are handled in Discord</h3><p style="font-size:13px;color:#68778b;line-height:1.8">We no longer accept department applications through this website. Join the main community Discord for community news, then choose the DOJ or department Discord for recruitment.</p><a class="btn" href="https://discord.gg/ugkSSc6EP3" target="_blank" rel="noopener">JOIN MAIN COMMUNITY DISCORD →</a></div></div></div></section>
+
+<section id="memberArea" style="display:none;background:#eef1f5">
+ <div class="wrap">
+  <div class="section-top"><div><div class="kicker">Secure member area</div><h2 id="memberTitle">Member dashboard</h2></div><button class="textlink" id="logoutBtn">SIGN OUT →</button></div>
+  <div class="staff-grid" style="margin-bottom:24px">
+   <div class="staff-group"><b id="profileName">Discord member</b><p id="profileMeta" style="font-size:12px;color:#68778b">Signed in</p></div>
+   <div class="staff-group"><b>Account access</b><p id="profileRole" style="font-size:12px;color:#68778b">Member</p></div>
+   <div class="staff-group"><b>Quick links</b><p style="font-size:12px;color:#68778b">Staff · Announcements · Discord recruitment</p></div>
+  </div>
+  <div id="adminPanel" style="display:none">
+   <div class="section-top"><div><div class="kicker">Administration</div><h2>Website control center</h2></div></div>
+   <div class="staff-grid">
+    <div class="staff-group"><h3 style="font:500 21px Georgia;color:#07162b">Add / update staff</h3>
+     <form id="staffForm"><label>Discord user ID</label><input id="staffDiscordId" required placeholder="Discord numeric ID"><label>Display name</label><input id="staffDisplayName" required placeholder="Staff display name"><label>Position / rank</label><input id="staffPosition" required placeholder="e.g. Department Director"><label>Department</label><select id="staffDepartment" required><option value="">Choose a department</option><option>DOJ Executive Office</option><option>Florida Highway Patrol</option><option>Broward County Sheriff</option><option>Fort Lauderdale Police Department</option><option>Broward County Sheriff Fire Rescue</option></select><button class="submit">SAVE STAFF MEMBER</button></form>
+     <div id="staffAdminList"></div>
+    </div>
+    <div class="staff-group"><h3 style="font:500 21px Georgia;color:#07162b">Publish announcement</h3>
+     <form id="announcementForm"><label>Headline</label><input id="announcementTitle" required><label>Category</label><input id="announcementCategory" value="COMMUNITY UPDATE" required><label>Message</label><textarea id="announcementBody" required></textarea><button class="submit">PUBLISH ANNOUNCEMENT</button></form>
+     <div id="announcementAdminList"></div>
+    </div>
+   </div>
+  </div>
+  <p id="memberNotice" style="font-size:12px;color:#68778b;margin-top:18px"></p>
+ </div>
+</section>
+
+</main>
+<footer><div class="foot"><div><b>DOJ:RP · FLORIDA STATE ROLEPLAY</b><small>Justice · Integrity · Service</small></div><div><a href="https://discord.gg/ugkSSc6EP3" target="_blank" rel="noopener" style="color:#d8b66d;font-size:10px;font-weight:900;letter-spacing:.1em">MAIN COMMUNITY DISCORD ↗</a></div><div class="disclaimer"><small>Fictional roleplay community. Not affiliated with the U.S. Department of Justice, State of Florida, or any real government agency.<br>© 2026 DOJ:RP Florida State Roleplay</small></div></div></footer>
+<div class="modal" id="modal"><div class="modal-card"><button class="x" id="close">×</button><div class="kicker">Department overview</div><h2 id="mTitle"></h2><p id="mDesc"></p><a class="btn discord-join" href="#" target="_blank" rel="noopener" id="mApply">Apply in Discord</a></div></div><div class="toast" id="toast"></div>
+<script>
+// Each department's recruitment button opens its own Discord server.
+const depts=[
+["DOJ Executive Office","DOJ","Department leadership, executive administration, community coordination, and roleplay oversight.","https://discord.gg/WfryCca8yh"],
+["Florida Highway Patrol","FHP","Statewide highway patrol, traffic enforcement, roadway safety, and coordinated law-enforcement operations.","https://discord.gg/CZSHD9JBug"],
+["Broward County Sheriff","BCSO","Countywide law enforcement, patrol operations, investigations, and public-safety response across Broward County.","https://discord.gg/RwjhGAWz94"],
+["Fort Lauderdale Police Department","FLPD","Municipal policing, neighborhood patrol, investigations, and community safety in Fort Lauderdale.","https://discord.gg/PDQxtVAYBx"],
+["Broward County Sheriff Fire Rescue","BSFR","Fire suppression, rescue operations, emergency medical response, and countywide incident support.","https://discord.gg/6sGnKmQXSr"]
+];
+// Main community links send visitors to the central DOJ:RP Discord server.
+document.querySelectorAll('.discord-join').forEach(link=>{if(!link.closest('#modal')){link.href='https://discord.gg/ugkSSc6EP3';link.target='_blank';link.rel='noopener';}});
+const grid=document.querySelector('#deptGrid');
+depts.forEach((d,i)=>{let c=document.createElement('article');c.className='dept';c.innerHTML=`<div class="dept-visual"><span>${d[1]}</span></div><div class="dept-copy"><h3>${d[0]}</h3><p>${d[2]}</p><button class="textlink" data-i="${i}">Explore department →</button><br><a class="textlink" href="${d[3]}" target="_blank" rel="noopener">Apply in Discord ↗</a></div>`;grid.append(c)});
+grid.addEventListener('click',e=>{let b=e.target.closest('[data-i]');if(!b)return;let d=depts[+b.dataset.i];document.querySelector('#mTitle').textContent=d[0];document.querySelector('#mDesc').textContent=d[2];document.querySelector('#mApply').href=d[3];document.querySelector('#modal').classList.add('show')});
+document.querySelector('#close').onclick=()=>document.querySelector('#modal').classList.remove('show');document.querySelector('#modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('show')};
+const leaderData=[["AG","Attorney General","DOJ Executive Leadership"],["DAG","Deputy Attorney General","Executive Administration"],["OPS","Director of Operations","Agency Coordination"]];
+leaderData.forEach(p=>{let c=document.createElement('article');c.className='leader';c.innerHTML=`<div class="initial">${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p><small>Position available for appointment</small>`;document.querySelector('#leaders').append(c)});
+const staffData=[["Executive Leadership","Owner / Co-Owner","Add leadership usernames here."],["Board of Directors","Directors","Add director usernames here."],["Management Team","Managers","Add management usernames here."],["Administration","Administrators","Add administrator usernames here."],["Moderation Team","Moderators","Add moderator usernames here."],["Department Command","Agency Commanders","Add department command usernames here."]];
+staffData.forEach((p,i)=>{let c=document.createElement('div');c.className='staff-group';c.innerHTML=`<div class="staff-head"><b>${p[0]}</b><button type="button">VIEW MEMBERS +</button></div><div class="staff-list"><p><b>${p[1]}</b></p><p>${p[2]}</p></div>`;c.querySelector('button').onclick=()=>{let l=c.querySelector('.staff-list');l.classList.toggle('open');c.querySelector('button').textContent=l.classList.contains('open')?'HIDE MEMBERS −':'VIEW MEMBERS +'};document.querySelector('#staffGrid').append(c)});
+const news=[["COMMUNITY UPDATE","DOJ:RP website launch","Welcome to the new DOJ:RP Florida State Roleplay community portal. Explore agency information and recruitment details."],["RECRUITMENT","Department applications","Recruitment interest is open across our federal and state roleplay agencies. Select a department above to learn more."],["COMMUNITY STANDARDS","Professional roleplay","Members are encouraged to review server rules, department SOPs, and roleplay expectations before official sessions."]];
+news.forEach(n=>{let c=document.createElement('article');c.className='announcement';c.innerHTML=`<time>${n[0]}</time><h3>${n[1]}</h3><p>${n[2]}</p>`;document.querySelector('#news').append(c)});
+document.querySelector('#menu').onclick=()=>document.querySelector('#nav').classList.toggle('open');document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>document.querySelector('#nav').classList.remove('open'));
+
+function showToast(msg){let t=document.querySelector('.toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',4500)}
+async function api(url,opts={}){const r=await fetch(url,{credentials:'same-origin',...opts,headers:{'Content-Type':'application/json',...(opts.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Request failed');return d}
+async function loadMember(){
+ try{
+  const data=await api('/api/me');if(!data.user)return;
+  document.querySelector('#memberArea').style.display='block';
+  document.querySelector('#profileName').textContent=data.user.username;
+  document.querySelector('#profileMeta').textContent='Discord ID: '+data.user.id;
+  document.querySelector('#profileRole').textContent=data.user.isAdmin?'Website Administrator':(data.user.isStaff?'DOJ Staff':'Community Member');
+  document.querySelector('#loginLink').textContent='My Dashboard';
+  document.querySelector('#loginLink').href='#memberArea';
+  document.querySelector('#memberTitle').textContent=data.user.isAdmin?'Administrator dashboard':'Member dashboard';
+  if(data.user.isAdmin){document.querySelector('#adminPanel').style.display='block';await loadAdmin()}
+ }catch(e){console.warn(e)}
+}
+async function loadAdmin(){
+ const [staff,announcements]=await Promise.all([api('/api/staff'),api('/api/announcements')]);
+ const sl=document.querySelector('#staffAdminList');sl.innerHTML='<h4>Current staff</h4>';
+ staff.items.forEach(s=>{const el=document.createElement('div');el.style.cssText='border-top:1px solid #dfe5ec;padding:9px 0;font-size:11px';el.textContent=s.displayName+' — '+s.position+' ('+s.department+') ';const b=document.createElement('button');b.className='textlink';b.textContent='REMOVE';b.onclick=async()=>{if(confirm('Remove this staff member?')){try{await api('/api/admin/staff/'+s.id,{method:'DELETE'});await loadAdmin()}catch(e){showToast(e.message)}}};el.append(b);sl.append(el)});
+ const nl=document.querySelector('#announcementAdminList');nl.innerHTML='<h4>Published announcements</h4>';
+ announcements.items.forEach(n=>{const el=document.createElement('div');el.style.cssText='border-top:1px solid #dfe5ec;padding:9px 0;font-size:11px';el.textContent=n.title+' ';const b=document.createElement('button');b.className='textlink';b.textContent='DELETE';b.onclick=async()=>{try{await api('/api/admin/announcements/'+n.id,{method:'DELETE'});await loadAdmin()}catch(e){showToast(e.message)}};el.append(b);nl.append(el)});
+}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.querySelector('#staffForm').onsubmit=async e=>{e.preventDefault();try{await api('/api/admin/staff',{method:'POST',body:JSON.stringify({discordId:staffDiscordId.value,displayName:staffDisplayName.value,position:staffPosition.value,department:staffDepartment.value})});e.target.reset();await loadAdmin();showToast('Staff member saved.')}catch(x){showToast(x.message)}};
+document.querySelector('#announcementForm').onsubmit=async e=>{e.preventDefault();try{await api('/api/admin/announcements',{method:'POST',body:JSON.stringify({title:announcementTitle.value,category:announcementCategory.value,body:announcementBody.value})});e.target.reset();await loadAdmin();showToast('Announcement published.')}catch(x){showToast(x.message)}};
+document.querySelector('#logoutBtn').onclick=async()=>{await api('/auth/logout',{method:'POST'});location.reload()};
+
+async function refreshPublicContent(){
+ try{
+  const [staffData,newsData]=await Promise.all([api('/api/staff'),api('/api/announcements')]);
+  const staffRoot=document.querySelector('#staffGrid');
+  if(staffRoot && staffData.items.length){
+   staffRoot.innerHTML='';
+   const groups={};
+   staffData.items.forEach(person=>{(groups[person.department]??=[]).push(person)});
+   Object.entries(groups).forEach(([department,people])=>{
+    const card=document.createElement('div');card.className='staff-group';
+    const head=document.createElement('div');head.className='staff-head';
+    const title=document.createElement('b');title.textContent=department;
+    const toggle=document.createElement('button');toggle.type='button';toggle.textContent='VIEW MEMBERS +';
+    const list=document.createElement('div');list.className='staff-list';
+    people.forEach(person=>{const row=document.createElement('p');row.textContent=person.displayName+' — '+person.position;list.append(row)});
+    toggle.onclick=()=>{list.classList.toggle('open');toggle.textContent=list.classList.contains('open')?'HIDE MEMBERS −':'VIEW MEMBERS +'};
+    head.append(title,toggle);card.append(head,list);staffRoot.append(card);
+   });
+  }
+  const newsRoot=document.querySelector('#news');
+  if(newsRoot && newsData.items.length){
+   newsRoot.innerHTML='';
+   newsData.items.forEach(item=>{
+    const card=document.createElement('article');card.className='announcement';
+    const category=document.createElement('time');category.textContent=item.category;
+    const title=document.createElement('h3');title.textContent=item.title;
+    const body=document.createElement('p');body.textContent=item.body;
+    card.append(category,title,body);newsRoot.append(card);
+   });
+  }
+ }catch(e){console.warn('Public content refresh failed:',e)}
+}
+refreshPublicContent();
+
+loadMember();
+
+</script>
+</body></html>
